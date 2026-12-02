@@ -2239,3 +2239,115 @@ textarea.form-input {
   }
 }
 
+/* ── Modern Web Platform Upgrades (Native Dialog, Exclusive Details, Forms, Handheld Dock) ── */
+html,
+body {
+  overflow-x: clip;
+}
+
+.td-native-faq summary {
+  list-style: none;
+}
+.td-native-faq summary::-webkit-details-marker {
+  display: none;
+}
+.td-native-faq[open] .td-faq-plus {
+  transform: rotate(45deg);
+}
+.td-faq-plus {
+  transition: transform 0.2s ease;
+}
+
+.form-input {
+  font-size: max(1rem, 1em);
+}
+.form-input:user-invalid {
+  border-color: #dc2626 !important;
+}
+textarea.form-input {
+  field-sizing: content;
+  min-height: 112px;
+}
+
+dialog.td-mobile-dialog {
+  margin: 0 0 0 auto;
+  padding: 0;
+  border: none;
+  width: min(380px, 100vw);
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  background: #111827;
+  color: #ffffff;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+dialog.td-mobile-dialog::backdrop {
+  background: rgba(17, 24, 39, 0.72);
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+body:has(dialog[open]) .td-handheld-dock {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(16px);
+}
+
+.td-handheld-dock {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .td-handheld-dock {
+    position: fixed;
+    left: 1rem;
+    right: 1rem;
+    bottom: max(0.85rem, env(safe-area-inset-bottom));
+    z-index: 95;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.35rem;
+    padding: 0.4rem;
+    border-radius: 999px;
+    background: rgba(17, 24, 39, 0.95);
+    border: 1px solid rgba(92, 164, 166, 0.45);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.32);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+
+  .td-dock-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    min-height: 44px;
+    border-radius: 999px;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .td-dock-item--cta {
+    background: #317dbf;
+    color: #ffffff;
+  }
+
+  body {
+    padding-bottom: 5.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+

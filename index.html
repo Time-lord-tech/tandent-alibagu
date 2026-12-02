@@ -4,12 +4,84 @@
     <meta charset="UTF-8" />
     <meta name="google-site-verification" content="YPqX6imYRPEik8epnRR3mt4rIqO1YyN2YX83BBGKomk" />
     <link rel="icon" type="image/png" href="/assets/logo-tandent-circle.png" />
+    <link rel="apple-touch-icon" href="/assets/logo-tandent-circle.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="TanDent Dental Clinic — Gentle, judgment-free dental care in Ilagan City. Affordable treatments, transparent pricing, and a calm environment designed for anxious patients. Visit us in Alibagu or Marana." />
-    <title>TanDent Dental Clinic — Gentle Care, Lasting Smiles</title>
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#317DBF" />
+
+    <title>TanDent Dental Clinic — Gentle, Judgment-Free Dental Care in Ilagan City</title>
+    <meta
+      name="description"
+      content="TanDent Dental Clinic — Gentle, judgment-free dental care in Ilagan City, Isabela. Transparent pricing, comfort-first protocols, emergency slots, and Alibagu & Marana branches."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://tandent-alibagu.vercel.app/" />
+
+    <!-- Hero Preload -->
+    <link rel="preload" as="image" href="/assets/recep.jpg" fetchpriority="high" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tandent-alibagu.vercel.app/" />
+    <meta property="og:title" content="TanDent Dental Clinic — Gentle Care, Lasting Smiles" />
+    <meta
+      property="og:description"
+      content="Judgment-free, anxiety-friendly dental care in Ilagan City, Isabela. Alibagu & Marana branches with transparent pricing."
+    />
+    <meta property="og:image" content="https://tandent-alibagu.vercel.app/assets/recep.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TanDent Dental Clinic — Ilagan City, Isabela" />
+    <meta
+      name="twitter:description"
+      content="Gentle, transparent dental care with Alibagu & Marana branches."
+    />
+    <meta name="twitter:image" content="https://tandent-alibagu.vercel.app/assets/recep.jpg" />
+
+    <!-- Geo Tags -->
+    <meta name="geo.region" content="PH-02" />
+    <meta name="geo.placename" content="Ilagan City, Isabela" />
+    <meta name="geo.position" content="17.1438;121.8906" />
+    <meta name="ICBM" content="17.1438, 121.8906" />
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Dentist & FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Dentist",
+            "name": "TanDent Dental Clinic",
+            "url": "https://tandent-alibagu.vercel.app/",
+            "image": "https://tandent-alibagu.vercel.app/assets/recep.jpg",
+            "telephone": "+639754477609",
+            "priceRange": "₱₱",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "A5, Triton Mall, Alibagu & Marana Talipapa",
+              "addressLocality": "Ilagan City",
+              "addressRegion": "Isabela",
+              "addressCountry": "PH"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 17.1438,
+              "longitude": 121.8906
+            },
+            "openingHours": ["Mo-Sa 09:00-18:00", "Su 13:00-18:00"]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
