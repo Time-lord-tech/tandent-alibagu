@@ -11,14 +11,6 @@ export default function TeamSection() {
           viewport={{ once: true }}
           style={{ textAlign: 'center', marginBottom: 'var(--space-xl)' }}
         >
-          <span
-            className="section-label"
-            style={{ color: 'var(--sage)', justifyContent: 'center' }}
-          >
-            <span className="section-label-line" style={{ background: 'var(--sage)' }} />
-            Meet the Experts
-            <span className="section-label-line" style={{ background: 'var(--sage)' }} />
-          </span>
           <h2 className="section-title" style={{ margin: '0 auto' }}>
             Trusted Hands, Gentle Hearts
           </h2>

@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Star } from 'lucide-react';
 import { patientReviews, timelineSteps } from '../../data/clinicData';
 
 export default function TimelineAndReviews() {
@@ -32,24 +31,20 @@ export default function TimelineAndReviews() {
           viewport={{ once: true, amount: 0.25 }}
         >
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-            <span className="section-label" style={{ color: 'var(--sage)' }}>
-              <span className="section-label-line" style={{ background: 'var(--sage)' }} />
-              Your First Visit
-            </span>
             <h2 className="section-title" style={{ color: 'var(--charcoal)' }}>
-              What to expect — no surprises.
+              What to expect on your first visit.
             </h2>
             <p
               style={{
                 color: 'var(--charcoal-soft)',
-                opacity: 0.78,
-                maxWidth: 500,
-                lineHeight: 1.8,
+                opacity: 0.85,
+                maxWidth: 520,
+                lineHeight: 1.75,
                 marginBottom: 'var(--space-xl)',
                 fontSize: '1.0625rem',
               }}
             >
-              We designed our first visit around your comfort. Here&apos;s exactly what happens — step by step.
+              We designed our first visit around your comfort. Here is exactly what happens step by step.
             </p>
           </motion.div>
 
@@ -81,14 +76,6 @@ export default function TimelineAndReviews() {
             viewport={{ once: true }}
             style={{ textAlign: 'center', marginBottom: 'var(--space-xl)' }}
           >
-            <span
-              className="section-label"
-              style={{ color: 'var(--sage)', justifyContent: 'center' }}
-            >
-              <span className="section-label-line" style={{ background: 'var(--sage)' }} />
-              Patient Stories
-              <span className="section-label-line" style={{ background: 'var(--sage)' }} />
-            </span>
             <h2 className="section-title" style={{ color: 'var(--charcoal)', margin: '0 auto', textAlign: 'center' }}>
               Patients who were scared, tell it best.
             </h2>
@@ -104,20 +91,11 @@ export default function TimelineAndReviews() {
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08, duration: 0.55 }}
               >
-                <span className="testimonial-badge">{r.badge}</span>
-                <div className="testimonial-stars" aria-label={`${r.rating} out of 5 stars`}>
-                  {Array.from({ length: r.rating }).map((_, j) => (
-                    <Star key={j} size={14} fill="#C9A96E" aria-hidden="true" />
-                  ))}
-                </div>
                 <p className="testimonial-text">&ldquo;{r.text}&rdquo;</p>
                 <div className="testimonial-author">
-                  <div className="testimonial-avatar" aria-hidden="true">
-                    {r.name.charAt(0)}
-                  </div>
                   <div className="testimonial-author-info">
                     <h5>{r.name}</h5>
-                    <span>Verified Patient</span>
+                    <span>{r.badge}</span>
                   </div>
                 </div>
               </motion.article>

@@ -1,11 +1,11 @@
 import { motion } from 'framer-motion';
-import { MapPin, Phone, Sparkles } from 'lucide-react';
+import { CheckCircle2, MapPin, Phone } from 'lucide-react';
 
 const stats = [
-  { value: '15+', label: 'Years Experience' },
-  { value: '5,000+', label: 'Smiles Restored' },
-  { value: '4.9★', label: 'Patient Rating' },
-  { value: '₱800', label: 'Starting Price' },
+  { value: '15+', label: 'Years experience' },
+  { value: '5,000+', label: 'Smiles restored' },
+  { value: '4.9 / 5', label: 'Patient rating' },
+  { value: '₱800', label: 'Starting price' },
 ];
 
 export default function AboutAndStats() {
@@ -17,12 +17,12 @@ export default function AboutAndStats() {
             <motion.div
               key={s.label}
               className="stat-item"
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: i * 0.08, duration: 0.55 }}
+              transition={{ delay: i * 0.08, duration: 0.5 }}
             >
-              <span className="stat-value">{s.value}</span>
+              <span className="stat-value" style={{ fontVariantNumeric: 'tabular-nums' }}>{s.value}</span>
               <span className="stat-label">{s.label}</span>
             </motion.div>
           ))}
@@ -33,10 +33,10 @@ export default function AboutAndStats() {
         <div className="about-inner">
           <motion.div
             className="about-images"
-            initial={{ opacity: 0, x: -32 }}
+            initial={{ opacity: 0, x: -24 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8, ease: [0.76, 0, 0.24, 1] }}
+            transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
           >
             <img
               src="/assets/chair.jpg"
@@ -52,37 +52,29 @@ export default function AboutAndStats() {
               height={600}
               loading="lazy"
             />
-            <div className="about-badge">
-              <span>Since 2018</span>
-              <span>Ilagan City, Isabela</span>
-            </div>
           </motion.div>
 
           <motion.div
             className="about-text"
-            initial={{ opacity: 0, x: 32 }}
+            initial={{ opacity: 0, x: 24 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8, ease: [0.76, 0, 0.24, 1], delay: 0.1 }}
+            transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1], delay: 0.08 }}
           >
-            <span className="section-label" style={{ color: 'var(--sage)' }}>
-              <span className="section-label-line" style={{ background: 'var(--sage)' }} />
-              Our Philosophy
-            </span>
             <h2 className="section-title" style={{ color: 'var(--charcoal)' }}>
               A gentle practice built on trust, not fear.
             </h2>
             <p>
-              TanDent Dental Clinic was founded to bring top-tier dental care to the heart of Ilagan. With branches in Alibagu and Marana, we&apos;ve built a modern, welcoming space for Isabela families.
+              TanDent Dental Clinic has served Ilagan families since 2018 across our Alibagu and Marana branches, creating a calm and approachable clinic environment.
             </p>
             <p>
-              We believe dental care shouldn&apos;t feel clinical or cold. Our team takes extra time to explain, to listen, and to make sure you feel safe and informed before any procedure begins.
+              We believe dental care should never feel clinical or rushed. Our team takes time to explain every option, listen carefully, and make sure you feel safe before any procedure begins.
             </p>
             <div className="about-features">
               {[
-                { icon: <MapPin size={18} />, label: 'Alibagu & Marana Branches' },
+                { icon: <MapPin size={18} />, label: 'Alibagu & Marana branches' },
                 { icon: <Phone size={18} />, label: '0975 447 7609' },
-                { icon: <Sparkles size={18} />, label: 'Modern Ultrasonic Tools' },
+                { icon: <CheckCircle2 size={18} />, label: 'Modern ultrasonic tools' },
               ].map((item) => (
                 <div key={item.label} className="about-feature">
                   <div className="about-feature-icon">{item.icon}</div>

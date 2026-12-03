@@ -34,24 +34,11 @@ export default function ContactAndCta() {
         >
           <h2>Your smile deserves gentle care</h2>
           <p>
-            Walk in with fear, walk out with a plan. No pressure, no judgment — just honest, affordable dentistry.
+            Walk in with fear, walk out with a plan. No pressure and no judgment, just honest, affordable dentistry.
           </p>
           <div className="hero-actions" style={{ justifyContent: 'center' }}>
             <a href={CTA_BOOK} target="_blank" rel="noopener noreferrer" className="btn-primary">
-              Book Online Now <ArrowRight size={16} />
-            </a>
-            <a
-              href="#contact"
-              className="btn-ghost"
-              style={{
-                background: 'rgba(255,255,255,0.1)',
-                color: 'white',
-                border: '1px solid rgba(255,255,255,0.2)',
-                padding: '1rem 2rem',
-                borderRadius: 'var(--radius-xl)',
-              }}
-            >
-              Send an Inquiry
+              Book online now <ArrowRight size={16} />
             </a>
           </div>
         </motion.div>
@@ -64,10 +51,6 @@ export default function ContactAndCta() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <span className="section-label" style={{ color: 'var(--sage)' }}>
-              <span className="section-label-line" style={{ background: 'var(--sage)' }} />
-              Get In Touch
-            </span>
             <h2 className="section-title" style={{ color: 'var(--charcoal)' }}>
               Ready for a judgment-free visit?
             </h2>
@@ -81,7 +64,7 @@ export default function ContactAndCta() {
                 <div key={item.label} className="contact-info-item">
                   <div className="contact-info-icon">{item.icon}</div>
                   <div>
-                    <span style={{ display: 'block', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--charcoal-soft)' }}>
+                    <span style={{ display: 'block', fontSize: '0.875rem', color: 'var(--charcoal-soft)' }}>
                       {item.label}
                     </span>
                     {item.link ? (

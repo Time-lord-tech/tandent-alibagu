@@ -28,10 +28,6 @@ export default function StickyServices() {
     <>
       <section id="services" className="services-sticky">
         <div className="services-header">
-          <span className="section-label" style={{ color: 'var(--gold)' }}>
-            <span className="section-label-line" style={{ background: 'var(--gold)' }} />
-            Our Services
-          </span>
           <h2 className="section-title" style={{ color: 'var(--white)', maxWidth: '550px' }}>
             Every reason to take care of your smile.
           </h2>
